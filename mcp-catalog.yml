@@ -95,6 +95,24 @@ catalog_servers:
       supports_dcr: true
       resource: "https://mcp.monday.com/mcp"
 
+  - id: taskade
+    name: "Taskade"
+    category: "Project Management"
+    url: "https://www.taskade.com/mcp"
+    logo_url: "/static/catalog-icons/taskade.png"
+    auth_type: "OAuth2.1"
+    provider: "Taskade"
+    description: "AI workspace for projects, tasks, agents, and automations (paid plan required)"
+    requires_api_key: false
+    tags: ["project-management", "tasks", "ai-agents", "automation"]
+    oauth:
+      issuer: "https://www.taskade.com"
+      authorization_url: "https://www.taskade.com/oauth2/authorize"
+      token_url: "https://www.taskade.com/oauth2/token"
+      scopes: ["mcp"]
+      supports_dcr: true
+      resource: "https://www.taskade.com/mcp"
+
   # Software Development
   - id: github
     name: "GitHub"
