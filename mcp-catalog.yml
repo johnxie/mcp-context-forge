@@ -102,7 +102,7 @@ catalog_servers:
     logo_url: "/static/catalog-icons/taskade.png"
     auth_type: "OAuth2.1"
     provider: "Taskade"
-    description: "AI workspace for projects, tasks, agents, and automations (paid plan required)"
+    description: "AI workspace for projects, tasks, agents, and automations"
     requires_api_key: false
     tags: ["project-management", "tasks", "ai-agents", "automation"]
     oauth:
